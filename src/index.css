@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-maroon: #4A0404;
+  --color-brand-maroon-light: #5C061E;
+  --color-brand-saffron: #D97706;
+  --color-brand-gold: #D4AF37;
+  --color-brand-cream: #FAF6F0;
+  --color-brand-charcoal: #2B1E19;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@utility font-serif {
+  font-family: var(--font-serif);
+}
+
+@utility font-sans {
+  font-family: var(--font-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #FAF6F0;
+  color: #2B1E19;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF6F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #4A0404;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D97706;
+}
+
+/* Base custom styles */
+.gradient-overlay {
+  background: linear-gradient(to bottom, rgba(74, 4, 4, 0.4) 0%, rgba(74, 4, 4, 0.75) 100%);
+}
+
+.text-stroke-gold {
+  -webkit-text-stroke: 1px #D4AF37;
+  color: transparent;
+}
+
+/* Selection */
+::selection {
+  background-color: rgba(74, 4, 4, 0.15);
+  color: #4A0404;
+}
